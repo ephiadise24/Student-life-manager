@@ -1,6 +1,3 @@
-# Ephrem Adise
-# UGR/0035/26
-# Section 01
 def calculate_average(total_sum, count):
     if count == 0:
         return 0
